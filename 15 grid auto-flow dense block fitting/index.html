@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Dense</title>
+    <style>
+        .contents{
+            display: grid;
+            grid-gap: 20px;
+            grid-template-columns: repeat(10, 1fr);
+            grid-auto-flow: dense;
+        }
+        .content:nth-child(6n){
+            background-color: darkblue;
+            grid-column: span 6;
+        }
+        .content:nth-child(8n){
+            background-color: tomato;
+            grid-row: span 2;
+        }
+        .content:nth-child(9n){
+            grid-row: span 2;
+        }
+        .content8 {
+      background: greenyellow !important;
+      grid-column-end: -1 !important;
+    }
+
+        .content{
+            background-color: black;
+            color: white;
+            padding: 2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="contents">
+       <div class="content content1">1</div>
+       <div class="content content2">2</div>
+       <div class="content content3">3</div>
+       <div class="content content4">4</div>
+       <div class="content content5">5</div>
+       <div class="content content6">6</div>
+       <div class="content content7">7</div>
+       <div class="content content8">8</div>
+       <div class="content content9">9</div>
+       <div class="content content10">10</div>
+       <div class="content content11">11</div>
+       <div class="content content12">12</div>
+       <div class="content content13">13</div>
+       <div class="content content14">14</div>
+       <div class="content content15">15</div>
+       <div class="content content16">16</div>
+       <div class="content content17">17</div>
+       <div class="content content18">18</div>
+       <div class="content content19">19</div>
+       <div class="content content20">20</div>
+       <div class="content content21">21</div>
+       <div class="content content22">22</div>
+       <div class="content content23">23</div>
+       <div class="content content24">24</div>
+       <div class="content content25">25</div>
+       <div class="content content26">26</div>
+       <div class="content content27">27</div>
+       <div class="content content28">28</div>
+       <div class="content content29">29</div>
+       <div class="content content30">30</div>
+       <div class="content content31">31</div>
+       <div class="content content32">32</div>
+       <div class="content content33">33</div>
+       <div class="content content34">34</div>
+       <div class="content content35">35</div>
+       <div class="content content36">36</div>
+       <div class="content content37">37</div>
+       <div class="content content38">38</div>
+       <div class="content content39">39</div>
+       <div class="content content40">40</div>
+       <div class="content content41">41</div>
+       <div class="content content42">42</div>
+       <div class="content content43">43</div>
+       <div class="content content44">44</div>
+       <div class="content content45">45</div>
+       <div class="content content46">46</div>
+       <div class="content content47">47</div>
+       <div class="content content48">48</div>
+       <div class="content content49">49</div>
+       <div class="content content50">50</div>
+       <div class="content content51">51</div>
+       <div class="content content52">52</div>
+       <div class="content content53">53</div>
+       <div class="content content54">54</div>
+       <div class="content content55">55</div>
+       <div class="content content56">56</div>
+       <div class="content content57">57</div>
+       <div class="content content58">58</div>
+       <div class="content content59">59</div>
+       <div class="content content60">60</div>
+    </div>
+</body>
+</html0
